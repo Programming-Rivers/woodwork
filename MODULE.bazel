@@ -1,0 +1,27 @@
+""" Bazel module containing laser cutting and woodwork schemas made by FreeCAD """
+
+module(
+    name = "woodwork",
+    version = "0.1.0",
+    compatibility_level = 1,
+)
+
+bazel_dep(
+    name = "rules_freecad",
+    version = "0.0.1",
+)
+
+bazel_dep(
+    name = "rules_python",
+    version = "1.6.3",
+)
+
+git_override(
+    module_name = "rules_freecad",
+    remote = "git@github.com:Programming-Rivers/rules_freecad.git",
+    commit = "7399e41342a6c212611ceb91e15bd081647effdb",
+)
+
+register_execution_platforms(
+    "@rules_freecad//platforms:freecad_linux_x86_64",
+)
