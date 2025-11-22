@@ -19,7 +19,6 @@ bazel_dep(
 git_override(
     module_name = "rules_freecad",
     remote = "git@github.com:Programming-Rivers/rules_freecad.git",
-    # commit = "7399e41342a6c212611ceb91e15bd081647effdb",
     commit = "eaf16cacdaf536e244816dd98afd17214e07f633",  # v0.1.1
 )
 
