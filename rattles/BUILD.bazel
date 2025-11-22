@@ -5,9 +5,14 @@ load(
 
 py_binary(
     name = "owl",
-    srcs = ["owl.py"],
+    srcs = [
+        "owl.py",
+    ],
     main = "owl.py",
     target_compatible_with = [
         "@rules_freecad//platforms:freecad_1.0.x",
+    ],
+    deps = [
+        "//geometry:bezier",
     ],
 )
